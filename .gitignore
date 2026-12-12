@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.pyc
+
+# PyInstaller 构建产物（体积大，不进仓库）
+_build/
+build/
+dist/
+*.spec
+
+# 打包 / 安装产物（走 GitHub Releases 分发，不进源码仓库）
+Output/
+程序/_internal/
+程序/*.exe
+
+# 个人配置（含分类、路径、偏好，勿提交）
+config.json
+icons/
+
+# 工作助手项目数据（含本地路径与记忆，勿提交）
+.workbuddy/
+
+# 临时诊断 / 测试文件
+_*.py
+_*.txt
+_*.png
+_*.cfg
+_test*/
+_trash*/
+*回收站*/
+*待删除*/
